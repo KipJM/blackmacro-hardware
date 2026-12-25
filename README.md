@@ -9,6 +9,12 @@
 > Additionally, if you're perhaps interested in purchasing an assembled blackmacro keyboard, let me know in github issues!
 > I'd love to see if it's possible to mass manufacture this thing to bring costs down.
 
+## See Also:
+- https://GitHub.com/KipJM/blackmacro-lib
+- https://GitHub.com/KipJM/blackmacro_firmware
+
+# About
+
 A bluetooth-capable condensed macro keyboard with a motorized jog wheel, powered by a Raspberry Pi Pico 2W.
 
 ### This keyboard's jog wheel gives you smooth analog control over the Davinci Resolve playhead, which is only possible on this keyboard or the official Speed Editor.
